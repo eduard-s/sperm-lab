@@ -42,7 +42,7 @@ function paintCell(context: CanvasRenderingContext2D, cell: SpermCell, time: num
   const selected = cell.id === display.selected;
   const color = selected ? palette.accent : palette.ink;
   const damage = palette.damage ?? "#b82735";
-  const paper = palette.paper ?? "#eff2ed";
+  const paper = palette.paper ?? "#fbfdff";
   const geometry = getCellGeometry(cell, time, width, height);
   const { anchor, scale, headRx: rx, headRy: ry } = geometry;
   const opacity = cell.alive ? .97 : .66;

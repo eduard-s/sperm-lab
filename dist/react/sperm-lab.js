@@ -133,7 +133,7 @@ export function SpermLab({ seed = 42, count = 48, initialFactors, initialFactor,
             setPaused(true);
         }
         let frame = 0, idleFrame = 0, last = 0, visible = true, destroyed = false, width = 0, height = 0;
-        let palette = { ink: "#303832", sage: "#6f897c", clay: "#a67769", accent: "#785448", paper: "#eff2ed", damage: "#b82735" };
+        let palette = { ink: "#17243a", sage: "#337e90", clay: "#a15570", accent: "#1557df", paper: "#fbfdff", damage: "#b82735" };
         function draw() {
             if (!world.current)
                 return;
@@ -229,7 +229,7 @@ export function SpermLab({ seed = 42, count = 48, initialFactors, initialFactor,
                 return;
             const computed = getComputedStyle(root.current);
             const token = (name, fallback) => computed.getPropertyValue(name).trim() || fallback;
-            palette = { ink: computed.color, sage: token("--sl-sage", "#6f897c"), clay: token("--sl-clay", "#a67769"), accent: token("--sl-accent", "#785448"), paper: token("--sl-paper", "#eff2ed"), damage: token("--sl-damage", "#b82735") };
+            palette = { ink: computed.color, sage: token("--sl-sage", "#337e90"), clay: token("--sl-clay", "#a15570"), accent: token("--sl-accent", "#1557df"), paper: token("--sl-paper", "#fbfdff"), damage: token("--sl-damage", "#b82735") };
             width = surface.clientWidth;
             height = surface.clientHeight;
             if (!width || !height)

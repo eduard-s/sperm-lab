@@ -1,9 +1,9 @@
 # Design
 
 Match the existing Nematic game and DNA damage lab on esmirnov.ai.
-Use the same sage, charcoal, and clay palette.
-Use Arial for prose and Courier for compact controls.
-Keep the component and canvas transparent.
+Use deep navy text and cobalt controls on cool white panels.
+Use a system sans serif for controls and prose.
+Keep the component background and canvas transparent. Place the sample on a pale aqua and lilac field.
 
 Use one large sample with 12 visible, independent factor sliders.
 Keep all sliders in the document flow.
